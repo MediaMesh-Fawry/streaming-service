@@ -34,6 +34,9 @@ storage:
     processed-bucket: mediamesh-processed
     path-style-access: true
 
+hls:
+  ttl: 6h
+
 management:
   endpoints:
     web:
